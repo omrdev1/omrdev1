@@ -55,8 +55,8 @@ Case studies: [grafikui.com/work](https://www.grafikui.com/work)
 
 ### OPEN SOURCE
 
-<a href="https://github.com/omrdev1/maddox-cli"><img src="https://img.shields.io/badge/MADDOX--CLI-1E1EFF?style=flat-square&logoColor=white"/></a> <code>v0.13.0</code>
-<br/>The open-source scanning engine behind Maddox Engine, published to npm as <code>maddox-engine</code> and usable with no account. Health scores, a Claude Code (<code>PostToolUse</code>) hook that checks an edit in about 60 ms, a git <code>pre-commit</code> hook, a read-only local MCP server, one-command setup (<code>maddox init</code>), one-file checks, safe auto-fixes that hold back inside animations, gradients and email templates, and token suggestions. The GitHub Action is listed on the GitHub Marketplace as Maddox Drift Check, and installs from a pinned lockfile. 164 tests, MIT.
+<a href="https://github.com/omrdev1/maddox-cli"><img src="https://img.shields.io/badge/MADDOX--CLI-1E1EFF?style=flat-square&logoColor=white"/></a> <code>v0.14.1</code>
+<br/>The open-source scanning engine behind Maddox Engine, published to npm as <code>maddox-engine</code> and usable with no account. Health scores, a Claude Code (<code>PostToolUse</code>) hook that checks an edit in about 60 ms, a git <code>pre-commit</code> hook, a read-only local MCP server, one-command setup (<code>maddox init</code>), one-file checks, safe auto-fixes that hold back inside animations, gradients and email templates, and token suggestions. The GitHub Action is listed on the GitHub Marketplace as Maddox Drift Check, and installs from a pinned lockfile. 218 tests, MIT.
 
 <a href="https://github.com/omrdev1/greenops-cli"><img src="https://img.shields.io/badge/GREENOPS--CLI-1E1EFF?style=flat-square&logoColor=white"/></a> <code>v0.15.0</code>
 <br/>Terraform carbon-footprint linter. Posts Scope 2 and 3 carbon, water and cost impact on the pull request before infrastructure is provisioned, with region suggestions that stay within the same jurisdiction. AWS, Azure and GCP, 185 tests, MIT. No network calls, no cloud credentials.
