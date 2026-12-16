@@ -34,10 +34,10 @@ Design engineering: design systems, motion and full-stack product, built end to 
 ### PROJECTS
 
 <a href="https://www.comprent.co.uk"><img src="https://img.shields.io/badge/COMPRENT-1E1EFF?style=flat-square&logoColor=white"/></a>
-<br/>UK landlord compliance platform built for the Renters' Rights Act 2025. A deterministic compliance engine works out deadlines and legal grounds, fills GOV.UK's official Form 3A and Form 4A PDFs, watches GOV.UK for guidance changes and tracks PRS Database readiness. The AI assistant answers from official guidance, checked against an eval set, and explains rather than decides. Stripe billing, tenant portal, installable on a phone, 357 tests. Recently: a regulatory library of the official forms with in-app preview and download, council pages with a free postcode check, tighter upload and email-abuse limits, and a public journal of GOV.UK-checked guides.
+<br/>The compliance platform for England's private landlords under the Renters' Rights Act 2025. It tracks statutory deadlines, prepares GOV.UK's official Form 3A and Form 4A, keeps the evidence for each property and watches official guidance for changes, with PRS Database readiness built in. The assistant answers from official guidance and shows its sources. Free for one property, with paid plans for portfolio landlords and letting agents.
 
 <a href="https://www.maddoxengine.com"><img src="https://img.shields.io/badge/MADDOX_ENGINE-1E1EFF?style=flat-square&logoColor=white"/></a>
-<br/>Catches design-system drift before it ships: inside Claude Code as files are edited, through a read-only MCP server for other agents, in git pre-commit, on every pull request, and from a live URL. Safe role-aware fixes, suggested tokens with a projected score, a CLI on npm, a GitHub Action on the Marketplace and a hosted dashboard for teams.
+<br/>Design-system verification for teams shipping with AI. Maddox checks code against your own design tokens as it is written, on every pull request and from a live URL, names the exact fix, and gives teams one health view across every project. Open-source CLI and GitHub Action, with a hosted dashboard for teams.
 
 <a href="https://www.blocinsights.com"><img src="https://img.shields.io/badge/BLOCINSIGHTS-1E1EFF?style=flat-square&logoColor=white"/></a>
 <br/>Qualitative research platform: a strategic question in, a synthesised panel insight report out, with verbatims attributed and a risk register. Stripe billing, Row Level Security end to end, AI synthesis with provider fallbacks and a watchdog that restarts stalled jobs.
@@ -55,11 +55,11 @@ Case studies: [grafikui.com/work](https://www.grafikui.com/work)
 
 ### OPEN SOURCE
 
-<a href="https://github.com/omrdev1/maddox-cli"><img src="https://img.shields.io/badge/MADDOX--CLI-1E1EFF?style=flat-square&logoColor=white"/></a> <code>v0.14.1</code>
-<br/>The open-source scanning engine behind Maddox Engine, published to npm as <code>maddox-engine</code> and usable with no account. Health scores, a Claude Code (<code>PostToolUse</code>) hook that checks an edit in about 60 ms, a git <code>pre-commit</code> hook, a read-only local MCP server, one-command setup (<code>maddox init</code>), one-file checks, safe auto-fixes that hold back inside animations, gradients and email templates, and token suggestions. The GitHub Action is listed on the GitHub Marketplace as Maddox Drift Check, and installs from a pinned lockfile. 218 tests, MIT.
+<a href="https://github.com/omrdev1/maddox-cli"><img src="https://img.shields.io/badge/MADDOX--CLI-1E1EFF?style=flat-square&logoColor=white"/></a> <code>v0.14.2</code>
+<br/>The open-source engine behind Maddox Engine, published to npm as <code>maddox-engine</code> and usable with no account. Health scores, a Claude Code hook that checks an edit in about 60 ms with a local install, a git pre-commit gate, a read-only MCP server, one-command setup and safe auto-fixes. Available on the GitHub Marketplace as Maddox Drift Check. MIT.
 
 <a href="https://github.com/omrdev1/greenops-cli"><img src="https://img.shields.io/badge/GREENOPS--CLI-1E1EFF?style=flat-square&logoColor=white"/></a> <code>v0.15.0</code>
-<br/>Terraform carbon-footprint linter. Posts Scope 2 and 3 carbon, water and cost impact on the pull request before infrastructure is provisioned, with region suggestions that stay within the same jurisdiction. AWS, Azure and GCP, 185 tests, MIT. No network calls, no cloud credentials.
+<br/>Terraform carbon-footprint linter. Posts Scope 2 and 3 carbon, water and cost impact on the pull request before infrastructure is provisioned, with region suggestions that stay within the same jurisdiction. AWS, Azure and GCP, MIT. No network calls, no cloud credentials.
 
 <a href="https://github.com/omrdev1/grafikui-motion"><img src="https://img.shields.io/badge/%40GRAFIKUI%2FMOTION-1E1EFF?style=flat-square&logoColor=white"/></a> <code>v1.0.2</code>
 <br/>Six React motion primitives: a Framer Motion entry point for product dashboards and a separate GSAP one for marketing pages, with reduced motion respected throughout. Used in Comprent, Blocinsights and grafikui.com. MIT.
