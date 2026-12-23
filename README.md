@@ -37,7 +37,7 @@ Design engineering: design systems, motion and full-stack product, built end to 
 <br/>The compliance platform for England's private landlords under the Renters' Rights Act 2025. It tracks statutory deadlines, prepares GOV.UK's official Form 3A and Form 4A, keeps the evidence for each property and watches official guidance for changes, with PRS Database readiness built in. The assistant answers from official guidance and shows its sources. Free for one property, with paid plans for portfolio landlords and letting agents.
 
 <a href="https://www.maddoxengine.com"><img src="https://img.shields.io/badge/MADDOX_ENGINE-1E1EFF?style=flat-square&logoColor=white"/></a>
-<br/>Design-system verification for teams shipping with AI. Maddox checks code against your own design tokens as it is written, on every pull request and from a live URL, names the exact fix, and gives teams one health view across every project. Open-source CLI and GitHub Action, with a hosted dashboard for teams.
+<br/>Design-system verification for teams shipping with AI. Maddox checks code against your own design tokens as it is written, on every pull request and from a live URL, names the nearest token, and gives teams one health view across every project. Rules tell an agent what to do; Maddox shows whether it did. Open-source CLI and GitHub Action, with a hosted dashboard for teams.
 
 <a href="https://www.blocinsights.com"><img src="https://img.shields.io/badge/BLOCINSIGHTS-1E1EFF?style=flat-square&logoColor=white"/></a>
 <br/>Qualitative research platform: a strategic question in, a synthesised panel insight report out, with verbatims attributed and a risk register. Stripe billing, Row Level Security end to end, AI synthesis with provider fallbacks and a watchdog that restarts stalled jobs.
@@ -55,8 +55,8 @@ Case studies: [grafikui.com/work](https://www.grafikui.com/work)
 
 ### OPEN SOURCE
 
-<a href="https://github.com/omrdev1/maddox-cli"><img src="https://img.shields.io/badge/MADDOX--CLI-1E1EFF?style=flat-square&logoColor=white"/></a> <code>v0.14.2</code>
-<br/>The open-source engine behind Maddox Engine, published to npm as <code>maddox-engine</code> and usable with no account. Health scores, a Claude Code hook that checks an edit in about 60 ms with a local install, a git pre-commit gate, a read-only MCP server, one-command setup and safe auto-fixes. Available on the GitHub Marketplace as Maddox Drift Check. MIT.
+<a href="https://github.com/omrdev1/maddox-cli"><img src="https://img.shields.io/badge/MADDOX--CLI-1E1EFF?style=flat-square&logoColor=white"/></a> <code>v0.15.4</code>
+<br/>The open-source engine behind Maddox Engine, published to npm as <code>maddox-engine</code> and usable with no account. Health scores, a Claude Code hook that checks an edit in about 60 ms with a local install, a git pre-commit gate, an MCP server that never edits your source, Lens (an overlay for your own dev site), one-command setup and suggested fixes. Available on the GitHub Marketplace as Maddox Drift Check. MIT.
 
 <a href="https://github.com/omrdev1/greenops-cli"><img src="https://img.shields.io/badge/GREENOPS--CLI-1E1EFF?style=flat-square&logoColor=white"/></a> <code>v0.15.0</code>
 <br/>Terraform carbon-footprint linter. Posts Scope 2 and 3 carbon, water and cost impact on the pull request before infrastructure is provisioned, with region suggestions that stay within the same jurisdiction. AWS, Azure and GCP, MIT. No network calls, no cloud credentials.
